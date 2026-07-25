@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Ishi 👋
 
-<!--
-**Ishikudeska/Ishikudeska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer who enjoys building applications, exploring new technologies, and continuously improving my skills. I have experience working across multiple programming languages and technologies, giving me the flexibility to tackle a wide variety of projects.
 
-Here are some ideas to get you started:
+## 💻 Languages & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🐍 Python
+* ⚡ C++
+* 🎯 C#
+* 🟨 JavaScript
+* ☕ Java
+* 🌐 HTML5
+* 🎨 CSS
+
+  Other than that I'm a
+  ## HUGE FREAKING NERD
+  peace
