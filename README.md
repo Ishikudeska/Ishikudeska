@@ -11,7 +11,3 @@ I'm a software developer who enjoys building applications, exploring new technol
 * ☕ Java
 * 🌐 HTML5
 * 🎨 CSS
-
-  Other than that I'm a
-  ## HUGE FREAKING NERD
-  peace
